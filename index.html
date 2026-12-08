@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Интерактивная галерея артефактов">
+    <meta name="keywords" content="галерея, артефакты, искусство">
+    <meta property="og:title" content="Галерея артефактов">
+    <meta property="og:description" content="Добавляйте и изучайте артефакты">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+
+    <title>Галерея артефактов</title>
+
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./script.js"></script>
+</head>
+<body>
+    <main>
+        <h1>Галерея артефактов</h1>
+
+        <form id="add-form">
+            <label>Название
+                <input id="artifact-title" type="text">
+            </label>
+
+            <label>Категория
+                <input id="artifact-category" type="text">
+            </label>
+
+            <label>URL изображения
+                <input id="artifact-image" type="text">
+            </label>
+
+            <button type="submit">Добавить</button>
+        </form>
+
+        <p id="banner" role="alert" hidden>Заполните все поля!</p>
+
+        <label for="search">Поиск по категории</label>
+        <input id="search" placeholder="Введите категорию">
+
+        <button id="theme-btn" type="button">Тёмная тема</button>
+
+        <p>Всего артефактов: <span id="count">0</span></p>
+
+        <nav id="tabs" aria-label="Категории"></nav>
+
+        <section id="gallery" aria-label="Артефакты"></section>
+
+        <dialog id="modal" aria-labelledby="modal-title">
+            <h2 id="modal-title"></h2>
+            <p id="modal-category"></p>
+            <img id="modal-image" src="./images/mountains.webp" alt="Изображение артефакта">
+            <button id="close-modal" type="button">Закрыть</button>
+        </dialog>
+    </main>
+</body>
+</html>
